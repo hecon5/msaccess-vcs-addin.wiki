@@ -26,6 +26,6 @@ NOTE: All prior version documents should be considered to be as-is (same with th
 |Version|
 |-|
 |[Version 3.1.54 and earlier](Zv3-1-54-Home)|
-|[Version 3.4](wiki/v3-4-x-Home) |
-|[Version 4.0](wiki/v4-0-37-Home) |
+|[Version 3.4](v3-4-x-Home) |
+|[Version 4.0](v4-0-37-Home) |
  

@@ -33,7 +33,7 @@ The options dialog can be opened from the main screen by click the `Options` but
  * **Save Table SQL** - In addition to the Access object, this creates a SQL statement like what you would use to create the table. Here again I find this easier to see at a glance what changed in the actual structure of the table between versions.
  * **Security** - Define the security level you would like to use for potentially sensitive information like file paths, user or domain name.
    * *None* - (Default) Just export everything like it is stored in the database.
-   * *Encrypt* - Use a basic encryption to mask sensitive data.
+   * *Encrypt* - Use a basic Zv3-1-54-Zv3-1-54-Encryption to mask sensitive data.
    * *Remove* - Remove the sensitive data from the export files. (Note that you may not be able to successfully build from source if you choose this option.)
  * **Run Sub Before Export** - Run a VBA subroutine before exporting the source code. This can be used to clean up temporary data, mask sensitive information, or anything else you want to do. This will be called using  `Application.Run`.
  * **Run Sub After Export** - Similar to the option above, this allows you to specify a VBA subroutine to run *after* exporting the source code.
@@ -74,21 +74,21 @@ One of the unique features of this add-in is the ability to build a fully functi
 
  * Save output specification changes for the selected table. You should see the Save Data column update in the list of tables when you click the Update button.
 
-## Encryption
+## Zv3-1-54-Encryption
 
-![](img/options-encryption.jpg)
+![](img/options-Zv3-1-54-Encryption.jpg)
 
-For more information about the encryption used by this add-in, please see [this page](Encryption).
+For more information about the Zv3-1-54-Encryption used by this add-in, please see [this page](Zv3-1-54-Encryption).
 
- * **I Understand** - Acknowledge that you have read the disclaimer, and and would like to set the encryption key.
+ * **I Understand** - Acknowledge that you have read the disclaimer, and and would like to set the Zv3-1-54-Encryption key.
  
- * **Key Name** - This is the name used to reference the encryption key that is stored in the registry. When multiple users are working on the same system, the can set the same key and name, and be able to decrypt the encrypted paths and other content when building the application from their respective computers.
+ * **Key Name** - This is the name used to reference the Zv3-1-54-Encryption key that is stored in the registry. When multiple users are working on the same system, the can set the same key and name, and be able to decrypt the encrypted paths and other content when building the application from their respective computers.
 
 ## Settings
 
 ![](img/options-settings.jpg)
 
-For more information about the encryption used by this add-in, please see [this page](Encryption).
+For more information about the Zv3-1-54-Encryption used by this add-in, please see [this page](Zv3-1-54-Encryption).
 
  * **Save as Default** - Save the current options as default for new projects. Anytime you export source and a `vcs-options.json` file does not already exist, it will use the default options that you have specified.
 
@@ -96,7 +96,7 @@ For more information about the encryption used by this add-in, please see [this 
 
  * **Clear Defaults** - Reset all the options to the default settings specified in the add-in source code. If you click this button, then the *Save as Default* button, it will reset any user customizations to the default options.
 
- * **Remove Add-In** - Uninstalls the add-in from your user profile, including all saved defaults and encryption keys.
+ * **Remove Add-In** - Uninstalls the add-in from your user profile, including all saved defaults and Zv3-1-54-Encryption keys.
 
 
  

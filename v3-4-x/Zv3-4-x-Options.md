@@ -22,7 +22,7 @@ click **Options** to open the **Options dialog**. Internally options are stored 
 
 Note that these options only determine what is *Exported* and saved to the JSON file. Any settings defined in the JSON source file will be applied when the Form or Report object is imported, regardless of the currently specified options.
 
-![Export Options Tab](img/options-export.jpg) 
+![Export Options Tab](v3-4-x/img/options-export.jpg) 
 
 |Setting <img width = 175> |**Default** <p> *(Setting)*|Description
 |-|:-:|:-
@@ -48,7 +48,7 @@ Note that these options only determine what is *Exported* and saved to the JSON 
 |**Run Sub After Export**|**Default: [Blank]**|Similar to the option above, this allows you to specify a VBA subroutine to run *after* exporting the source code.
 
 ## Table Data
-![Table Data Options Tab Image](img/options-table-data.jpg)
+![Table Data Options Tab Image](v3-4-x/img/options-table-data.jpg)
 
 The Table Data tab allows you to selectively include certain tables from which to include table ***data*** in version control. The *structure* of the tables is already being saved, but this gives you the additional option of saving the *data* itself.
 
@@ -78,7 +78,7 @@ The concept here is that you are selecting the table from which you want to save
    <p>
 
 ## Build
-![Build Options Tab Image](img/options-build.jpg)
+![Build Options Tab Image](v3-4-x/img/options-build.jpg)
 
 A unique feature of this add-in is the ability to build a fully functioning database completely from source files. This allows multi-user development in a more typical development workflow where source files are exported and combined to build the end product.
 
@@ -91,7 +91,7 @@ A unique feature of this add-in is the ability to build a fully functioning data
 ## Settings
 These affect your system at large; not just the currently open Access Project.
 
-![Settings Options Tab](img/options-settings.jpg)
+![Settings Options Tab](v3-4-x/img/options-settings.jpg)
 
 |Setting <img width = 175> |Description
 |-|:-
@@ -100,4 +100,4 @@ These affect your system at large; not just the currently open Access Project.
 |**Restore Defaults**|In the current project (open database), restore options to default values based on saved system defaults.
 |**Clear Defaults**|Reset options to default the settings specified in the add-in source code. If you click this button, then the **Save as Default** button, it will reset all user customizations to the default options.
 |***Remove Add-In***
-|**Uninstall**|Uninstalls the add-in from your user profile, including all saved defaults and encryption keys. <p> [Click here for Install / Uninstall Instructions](Installation)
+|**Uninstall**|Uninstalls the add-in from your user profile, including all saved defaults and encryption keys. <p> [Click here for Install / Uninstall Instructions](Zv3-4-x-Installation)

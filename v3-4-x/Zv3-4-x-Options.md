@@ -78,7 +78,7 @@ The concept here is that you are selecting the table from which you want to save
    <p>
 
 ## Build
-![Build Options Tab Image](v3-4-x/img/options-build.jpg)
+![Build Options Tab Image](wiki/v3-4-x/img/options-build.jpg)
 
 A unique feature of this add-in is the ability to build a fully functioning database completely from source files. This allows multi-user development in a more typical development workflow where source files are exported and combined to build the end product.
 

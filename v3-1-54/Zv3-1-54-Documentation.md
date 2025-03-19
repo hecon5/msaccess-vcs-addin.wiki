@@ -16,7 +16,7 @@ The options dialog can be opened from the main screen by click the `Options` but
 
 ## General
 
-![](wiki/v3-1-54/img/options-general.jpg)
+![](/wiki/v3-1-54/img/options-general.jpg)
 
  * **Export Folder** - I like to keep this relative to the project, but it can be customized here.
     * *[Blank]* - Use default name of `/[database.accdb].src`, i.e. `/Test.accdb.src`

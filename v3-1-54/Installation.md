@@ -1,0 +1,1 @@
+ Simply download `Version.Control.zip` from the [Releases](https://github.com/joyfullservice/msaccess-vcs-integration/releases) page, extract `Version Control.accda` and run the file.

@@ -91,7 +91,7 @@ A unique feature of this add-in is the ability to build a fully functioning data
 ## Settings
 These affect your system at large; not just the currently open Access Project.
 
-![Settings Options Tab](v3-4-x/img/options-settings.jpg)
+![Settings Options Tab](./v3-4-x/img/options-settings.jpg)
 
 |Setting <img width = 175> |Description
 |-|:-

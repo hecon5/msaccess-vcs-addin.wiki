@@ -4,7 +4,7 @@ Welcome! On this project wiki you will find some more detailed information about
 ## [Quick Start](wiki/Quick-Start)
 Want to get started quickly? Here is a brief overview to get you started.
 
-## [Documentation](Zv3-4-x-Documentation)
+## [Documentation](wiki/Documentation)
 Describes how to install and use this tool, as well as detailed descriptions of the options provided.
 
 ### [FAQs](wiki/FAQs)

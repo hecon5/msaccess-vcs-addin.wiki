@@ -14,7 +14,7 @@ Note, this only affects projects where you do not have a working copy of the Mic
 
 ## Legacy Documentation Below
 
-![](img/options-encryption.jpg)
+![s](img/options-encryption.jpg)
 
  * **I Understand** - Acknowledge that you have read the disclaimer, and and would like to set the encryption key.
  

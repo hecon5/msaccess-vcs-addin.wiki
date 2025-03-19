@@ -23,6 +23,8 @@ Describes what this add-in is designed to do, and what is outside the scope of t
 Prior versions of documentation are found below.
 NOTE: All prior version documents should be considered to be as-is (same with these documents) and is not updated. They're provided as a historical reference if you find yourself with export files related to one of these versions.
 
-[Version 3.1.54 and earlier](wiki/v3-1-54/Home)
+[Version 3.1.54 and earlier](wiki/v3-1-54/Home) 
+<p>
 [Version 3.4](wiki/v3-4-x/Home)
+<p>
 [Version 4.0](wiki/v4-0-37/Home)
